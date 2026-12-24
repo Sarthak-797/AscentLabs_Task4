@@ -37,9 +37,61 @@ Task4/
 
 Compile the Java files:
 ```bash
-javac *.java
-java MessBillSplitter
-```
+# 1. Clone the repository
+git clone YOUR_GITHUB_REPOSITORY_URL
 
+# 2. Navigate to the repository
+cd AscentLabs_Task4
+
+# 3. Compile all Java files and create the package folder
+javac -d . *.java
+
+# 4. Run the application
+java task4.MessBillSplitter
+```
+## Sample Output
+
+```text
+Enter number of members: 3
+Enter member 1 name: ram
+Enter member 2 name: rahul
+Enter member 3 name: aman
+
+Enter number of expenses: 3
+
+Expense 1
+Who paid? ram
+Enter amount: 200
+Enter description: auto
+
+Expense 2
+Who paid? rahul
+Enter amount: 300
+Enter description: ice-cream
+
+Expense 3
+Who paid? aman
+Enter amount: 150
+Enter description: game center
+
+===== MESS EXPENSE SUMMARY =====
+
+Recorded Expenses:
+ram paid Rs.200.00 for auto
+rahul paid Rs.300.00 for ice-cream
+aman paid Rs.150.00 for game center
+
+Total Expense: Rs.650.00
+Each Member's Share: Rs.216.67
+
+===== INDIVIDUAL BALANCES =====
+ram: Rs.-16.67 (Owes)
+rahul: Rs.83.33 (Gets Back)
+aman: Rs.-66.67 (Owes)
+
+===== WHO OWES WHOM =====
+ram owes rahul Rs.16.67
+aman owes rahul Rs.66.67
+```
 ## Learning Outcome
 Gained practical experience in managing collections, handling user input, working with multiple Java classes, and performing calculations to distribute shared expenses.
