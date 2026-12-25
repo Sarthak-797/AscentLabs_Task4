@@ -38,7 +38,7 @@ Task4/
 Compile the Java files:
 ```bash
 # 1. Clone the repository
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Sarthak-797/AscentLabs_Task4
 
 # 2. Navigate to the repository
 cd AscentLabs_Task4
